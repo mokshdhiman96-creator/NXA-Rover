@@ -12,6 +12,7 @@ IN4    -      14
 # ---------------------------------
  
 Driver terminal	Connect
+
 OUT1	- Left front motor (+)
 
 OUT2 -	Left front motor (−)
