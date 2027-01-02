@@ -11,15 +11,15 @@ IN4    -      14
 
 # ---------------------------------
  
-MOTOR DRIVER      -         MOTORS
-
-OUT1          -             MOTOR1
-
-OUT1          -             MOTOR2
-
-OUT2          -            MOTOR3
-
-OUT4          -            MOTOR4
+Driver terminal	Connect
+OUT1	- Left front motor (+)
+OUT2 -	Left front motor (−)
+OUT1 -	Left rear motor (+)
+OUT2 -	Left rear motor (−)
+OUT3 -	Right front motor (+)
+OUT4 -	Right front motor (−)
+OUT3 -	Right rear motor (+)
+OUT4	- Right rear motor (−)
 
 # ---------------------------------
 
