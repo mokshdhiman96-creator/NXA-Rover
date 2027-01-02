@@ -25,6 +25,6 @@ OUT4          -            MOTOR4
 
 BATTERY        -           MOTOR DRIVER
 
-7.4V                      12V
+7.4V           -           12V
 
-GND                       GND
+GND            -           GND
