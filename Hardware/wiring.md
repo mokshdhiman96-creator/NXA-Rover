@@ -1,25 +1,25 @@
 # Wiring
 ESP32   -     MOTOR DRIVER
 
-IN1          26
+IN1    -      26
 
-IN2          27
+IN2    -      27
 
-IN3          13
+IN3    -      13
 
-IN4          14
+IN4    -      14
 
 # ---------------------------------
  
 MOTOR DRIVER      -         MOTORS
 
-OUT1                       MOTOR1
+OUT1          -             MOTOR1
 
-OUT1                       MOTOR2
+OUT1          -             MOTOR2
 
-OUT2                       MOTOR3
+OUT2          -            MOTOR3
 
-OUT4                       MOTOR4
+OUT4          -            MOTOR4
 
 # ---------------------------------
 
