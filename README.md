@@ -14,6 +14,12 @@ The NXA-Rover can be upgraded to much higher levels by adding sensors such as
 
 # Tech Stack
 1.C++ Embedded coding
+2.web devlopment languages if you want to make an dashboard
+
+
+
+
+
 
 
 
